@@ -1,0 +1,36 @@
+:root {
+  --theme-color: #146b77;
+  --ink: #18334a;
+  --muted: #5b7082;
+  --line: #dce7eb;
+  --soft: #f3f8f8;
+}
+body { color: var(--ink); font-size: 16px; }
+.sidebar { background: #f8fbfb; border-right: 1px solid var(--line); }
+.sidebar .app-name { font-weight: 750; letter-spacing: .03em; }
+.sidebar-nav > ul > li { margin: 1em 0; }
+.sidebar-nav li > a { font-size: 15px; }
+.sidebar-nav li.active > a { color: #126572; font-weight: 700; }
+.content { padding-top: 38px; }
+.markdown-section { max-width: 900px; font-size: 16px; line-height: 1.8; }
+.markdown-section h1, .markdown-section h2, .markdown-section h3 { color: var(--ink); font-weight: 750; }
+.markdown-section h1 { font-size: 2.15rem; letter-spacing: -.025em; }
+.markdown-section h2 { border-bottom: 1px solid var(--line); padding-bottom: .35em; }
+.markdown-section a { color: #126572; }
+.markdown-section table { display: table; width: 100%; }
+.markdown-section th { background: var(--soft); }
+.markdown-section blockquote { border-left: 4px solid #1b8190; background: var(--soft); padding: .6em 1.2em; }
+.hero { border-radius: 20px; padding: 40px; margin: 0 0 28px; background: linear-gradient(125deg,#17344b,#126c79); color: #fff; }
+.hero .eyebrow { display: block; color: #afe1de; letter-spacing: .16em; font-size: 14px; font-weight: 700; }
+.hero h1 { color: #fff; border: 0; font-size: clamp(2rem,4vw,3.1rem); margin: .25em 0; }
+.hero p { color: #e5f1f0; margin: 0; max-width: 600px; }
+.tile-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin: 24px 0 30px; }
+.tile-grid a { display: block; text-decoration: none; border: 1px solid var(--line); border-radius: 14px; padding: 22px; background: #fff; box-shadow: 0 8px 24px rgba(12,49,63,.04); }
+.tile-grid a:hover, .tile-grid a:focus-visible { border-color: #27909a; transform: translateY(-2px); }
+.tile-grid strong { display: block; color: var(--ink); font-size: 1.12rem; }
+.tile-grid span { display: block; color: var(--muted); margin-top: 5px; }
+.file-list { list-style: none; padding-left: 0 !important; }
+.file-list li { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 10px 0; }
+.file-list a { font-weight: 650; }
+.file-list small { display: block; color: var(--muted); font-size: 14px; }
+@media (max-width: 700px) { .hero { padding: 26px; } .tile-grid { grid-template-columns: 1fr; } .markdown-section { padding: 0 20px; } }
