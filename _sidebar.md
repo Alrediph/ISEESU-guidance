@@ -2,6 +2,7 @@
 - 办事指南
   - [报销：从预算到归档](/guides/报销/README.md)
   - [活动：从策划到复盘](/guides/活动/README.md)
+  - [活动场地预约](/guides/活动/活动场地预约指南.md)
 - 文件下载
   - [报销文件](/files/报销文件/README.md)
   - [记录文件](/files/记录文件/README.md)
